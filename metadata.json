@@ -1,0 +1,9 @@
+
+{
+  "name": "NNM Wedding Events & TN50 Decors - Premium Event Management",
+  "description": "Premium event planning in Nannilam. Specializing in royal weddings, traditional decor, catering, and grand celebrations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
